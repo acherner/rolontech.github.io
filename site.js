@@ -28,19 +28,6 @@ gallery.querySelectorAll('button').forEach(button => {
   });
 });
 
-const player = document.querySelector('dialog');
-const frame = player.querySelector('iframe');
-document.querySelector('.film').addEventListener('click', event => {
-  if (!player.showModal || event.ctrlKey || event.metaKey || event.shiftKey) return;
-  event.preventDefault();
-  player.showModal();
-  frame.src = 'https://player.vimeo.com/video/528602815?autoplay=1&dnt=1';
-});
-player.addEventListener('close', () => frame.removeAttribute('src'));
-player.addEventListener('click', event => {
-  if (event.target === player) player.close();
-});
-
 const copy = document.querySelector('.email button');
 const statusText = document.querySelector('.email span');
 if (navigator.clipboard) {

@@ -26,6 +26,7 @@
     <div class="wrap bar">
       <a class="brand" href="#top"><img width="40" height="34" src="assets/mark.svg" alt="">RolonTech</a>
       <nav id="nav" aria-label="Main">
+        <a href="#products">Products</a>
         <a href="#drones">Drone systems</a>
         <a href="#mods">Simulation &amp; 3D</a>
         <a href="#about">About us</a>
@@ -45,10 +46,7 @@
           <p class="label">Engineering studio</p>
           <h1 id="title">Drone systems<br>&amp; simulation<span>.</span></h1>
           <p class="lead">We build custom UAVs and create real-time 3D environments for training, simulation and games.</p>
-          <div class="actions">
-            <a class="button" href="#products">Explore capabilities<svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a class="film" href="https://vimeo.com/528602815"><span aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m4 2 10 6-10 6z"/></svg></span>Watch video</a>
-          </div>
+          <a class="button explore" href="#products">Explore products <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
         <div class="gallery" hidden>
           <button class="round" aria-label="Previous image"><svg class="left" aria-hidden="true"><use href="#arrow"/></svg></button>
@@ -60,7 +58,10 @@
     </section>
 
     <section class="wrap capabilities" id="products" aria-labelledby="cap-title">
-      <h2 id="cap-title">Our capabilities<span>.</span></h2>
+      <div class="product-heading">
+        <h2 id="cap-title">Products<span>.</span></h2>
+        <a class="button" id="alef" href="https://alef.rolontech.com">Sign in to Alef <svg aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
       <div class="columns">
         <article id="drones">
           <img src="assets/detail.webp" alt="Concept rendering of a drone motor and carbon fibre arm" width="1200" height="800" loading="lazy">
@@ -124,13 +125,7 @@
     <div class="wrap">
       <a class="brand" href="#top"><img width="32" height="28" src="assets/mark.svg" alt="">RolonTech</a>
       <small>© 2027 RolonTech</small>
-      <a href="https://alef.rolontech.com" id="alef">Alef sign in <svg aria-hidden="true"><use href="#external"/></svg></a>
     </div>
   </footer>
-  <dialog aria-label="RolonTech drone video">
-    <form method="dialog"><button class="round" aria-label="Close video">×</button></form>
-    <iframe title="RolonTech drone video" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-    <a href="https://vimeo.com/528602815">Watch on Vimeo ↗</a>
-  </dialog>
 </body>
 </html>
